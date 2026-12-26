@@ -1,0 +1,14 @@
+{
+  "fr": {
+    "title": "Chocolaterie",
+    "paths": "chocolaterie",
+    "isFeatured": false,
+    "position": 0
+  },
+  "en": {
+    "title": "Chocolaterie",
+    "paths": "chocolaterie",
+    "isFeatured": false,
+    "position": 0
+  }
+}
